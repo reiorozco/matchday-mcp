@@ -1,7 +1,7 @@
 {
   "name": "matchday-mcp",
-  "version": "0.1.0",
-  "description": "MCP server for live football data (teams, fixtures, results, standings) powered by TheSportsDB. Built with TypeScript and Zod.",
+  "version": "0.1.1",
+  "description": "MCP server for live football data (teams, fixtures, results, standings) powered by football-data.org. Built with TypeScript and Zod.",
   "license": "MIT",
   "author": "Reinaldo Orozco",
   "type": "module",
@@ -20,7 +20,7 @@
     "dist"
   ],
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   },
   "keywords": [
     "mcp",
@@ -28,7 +28,7 @@
     "claude",
     "football",
     "soccer",
-    "thesportsdb",
+    "football-data",
     "ai-tools",
     "zod"
   ],
